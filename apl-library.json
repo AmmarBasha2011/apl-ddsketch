@@ -1,20 +1,20 @@
 {
-  "name": "ddsketch",
-  "package": "ddsketch",
-  "version": "1.0.0",
-  "title": "مكتبة ddsketch — مكتبة ddsketch للغة APL للغة APL",
-  "description": "مكتبة ddsketch للغة APL. كلمات عربية للغة APL تلف حزمة ddsketch.",
-  "entry": "ddsketch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ddsketch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ddsketch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ddsketch"
+ "name": "ddsketch",
+ "package": "ddsketch",
+ "version": "1.0.0",
+ "title": "مكتبة ddsketch للغة APL",
+ "description": "مكتبة ddsketch للغة APL. كلمات عربية للغة APL تلف حزمة ddsketch.",
+ "entry": "ddsketch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ddsketch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ddsketch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ddsketch"
 }
