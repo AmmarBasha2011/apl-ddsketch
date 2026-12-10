@@ -3,7 +3,7 @@
  "package": "ddsketch",
  "version": "1.0.0",
  "title": "مكتبة ddsketch للغة APL",
- "description": "مكتبة ddsketch للغة APL. كلمات عربية للغة APL تلف حزمة ddsketch.",
+ "description": "تقدير التوزيعات الكمّية الموزّعة بأسماء عربية: تحويل الرسوم إلى protobuf وفكّها.",
  "entry": "ddsketch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
